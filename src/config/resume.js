@@ -6,7 +6,7 @@ export const resumeInfo = {
   basic: {
     name: '王博',
     job: '全栈开发',
-    avatar: '/avatar.jpg', 
+    avatar: 'avatar.jpg', 
     intro: '软件工程本科，掌握Java、Python、Vue、C++/Qt多栈开发，具备桌面工具、GNSS协议解析、数据可视化项目实战经验，熟悉前后端主流技术栈，擅长分层架构设计与协议开发，学习能力强，具备良好工程化思维与团队协作能力。',
     phone: '184-3536-3375',
     email: '2562105152@qq.com',
@@ -31,7 +31,7 @@ export const resumeInfo = {
       major: '软件工程',
       degree: '本科',
       startTime: '2023.09',
-      endTime: '2027.06',
+      endTime: '2027.09',
       desc: '专业基础扎实，完成各类课程实训；积极参与校园分享、社会实践与志愿服务；兼顾文体活动，获奖学金、竞赛多项荣誉，做到理论与开发实操结合。'
     }
   ],

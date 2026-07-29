@@ -14,8 +14,12 @@
                  </div>
                  <!-- 个人文字信息 -->
                   <div>
-                    <h1 class="text-[24px] font-bold text-dark">{{ resume.basic.name }}</h1>
-                    <div class="text-primary font-medium my-1">{{ resume.basic.job }}</div>
+                    <h1 class="text-[24px] font-bold text-dark">
+                      <TypeWriter :text="resume.basic.name" :speed="120" />
+                    </h1>
+                    <div class="text-primary font-medium my-1">
+                      <TypeWriter :text="resume.basic.job" :speed="100" :delay="800" />
+                    </div>
                     <p class="text-gray-600 text-sm my-3">{{ resume.basic.intro }}</p>
                     <!-- 联系方式网格布局：移动端1列，PC端2列 -->
                      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-1 text-sm">
@@ -37,7 +41,7 @@
          </InfoCard>
 
          <!-- 专业技能 -->
-         <InfoCard title="专业技能">
+         <InfoCard title="专业技能" data-reveal="0">
           <div class="flex flex-wrap gap-2">
             <span
             v-for="(item,index) of resume.skills"
@@ -51,7 +55,7 @@
          </InfoCard>
 
          <!-- 教育经历 -->
-         <InfoCard title="教育经历">
+         <InfoCard title="教育经历" data-reveal="100">
           <TimelineItem
           v-for="(item,index) of resume.education"
           :key="index"
@@ -64,7 +68,7 @@
          </InfoCard>
 
          <!-- 工作经历 -->
-         <InfoCard title="工作经历" v-if="resume.experience">
+         <InfoCard title="工作经历" v-if="resume.experience" data-reveal="200">
           <TimelineItem
           v-for="(item,index) of resume.experience"
           :key="item.name"
@@ -77,7 +81,7 @@
          </InfoCard>
 
          <!-- 项目经历 -->
-         <InfoCard title="项目经历">
+         <InfoCard title="项目经历" data-reveal="300">
           <TimelineItem
           v-for="item of resume.projects"
           :key="item.name"
@@ -99,7 +103,12 @@
 </template>
 
 <script setup>
+
 import TimelineItem from './components/TimelineItem.vue'
 import InfoCard from './components/InfoCard.vue'
 import { resumeInfo as resume} from './config/resume.js'
+import TypeWriter from './components/TypeWriter.vue'
+import { useScrollReveal} from './composables/useScrollReveal'
+useScrollReveal()
+
 </script>
