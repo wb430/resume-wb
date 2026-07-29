@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "vue": "^3.5.39"
@@ -19,6 +20,5 @@
     "prettier": "^3.9.6",
     "unocss": "^66.7.5",
     "vite": "^8.1.1"
-  },
-  "deploy": "gh-pages -d dist"
+  }
 }
