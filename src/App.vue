@@ -1,4 +1,5 @@
 <template>
+  <ParticleBackground :particleCount = "40"/>
    <!-- 页面外层容器，控制整体边距 -->
     <div class="py-8 px-4 mx-auto">
       <!-- 内容最大宽度限制、水平居中 -->
@@ -43,14 +44,20 @@
          <!-- 专业技能 -->
          <InfoCard title="专业技能" data-reveal="0">
           <div class="flex flex-wrap gap-2">
-            <span
-            v-for="(item,index) of resume.skills"
-            :key="index" 
+            <!-- <span
+            v-for="(item,index) of resume.skills" :key="index" 
             class="px-3 py-1 bg-slate-100 rounded text-sm"
             >
               {{ item.label }}
               <span class="text-gray-400">| {{ item.level }}</span>
-            </span>
+            </span> -->
+            <SkillBar
+            v-for="(item,index) of resume.skills"
+            :key="index"
+            :label="item.label"
+            :level="item.level"
+            >
+            </SkillBar>
           </div>
          </InfoCard>
 
@@ -111,4 +118,6 @@ import TypeWriter from './components/TypeWriter.vue'
 import { useScrollReveal} from './composables/useScrollReveal'
 useScrollReveal()
 
+import ParticleBackground from './components/ParticleBackground.vue'
+import SkillBar from './components/SkillBar.vue'
 </script>
