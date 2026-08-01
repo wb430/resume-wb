@@ -1,5 +1,6 @@
 <template>
   <ParticleBackground :particleCount = "40"/>
+  <ThemeToggle />
    <!-- 页面外层容器，控制整体边距 -->
     <div class="py-8 px-4 mx-auto">
       <!-- 内容最大宽度限制、水平居中 -->
@@ -120,4 +121,5 @@ useScrollReveal()
 
 import ParticleBackground from './components/ParticleBackground.vue'
 import SkillBar from './components/SkillBar.vue'
+import ThemeToggle from './components/ThemeToggle.vue'
 </script>

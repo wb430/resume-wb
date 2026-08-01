@@ -4,10 +4,11 @@
   box-sizing: border-box;
 }
 body {
-  background-color: #f1f5f9;
-  color: #334155;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
   font-size: 15px;
   line-height: 1.6;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 ul {
   list-style: none;
@@ -15,4 +16,23 @@ ul {
 a {
   color: inherit;
   text-decoration: none;
+}
+:root {
+  --bg-primary: #f1f5f9;
+  --bg-card: #ffffff;
+  --text-primary: #334155;
+  --text-secondary: #64748b;
+  --accent: #2563eb;
+  --border-color: #e2e8f0;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
+
+:root[data-theme="dark"] {
+  --bg-primary: #0f172a;
+  --bg-card: #1e293b;
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --accent: #60a5fa;
+  --border-color: #334155;
+  --shadow-color: rgba(0, 0, 0, 0.3);
 }

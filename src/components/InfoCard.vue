@@ -15,7 +15,7 @@ mb-6
 margin-bottom 底部外边距，下方留出间距
 整体作用：白色卡片、圆角、浅阴影、自适应内边距，下方留白 
 -->
-  <div class="bg-white rounded-lg shadow-sm p-5 md:p-6 mb-6">
+  <div ref="cardRef" class="bg-white rounded-lg shadow-sm p-5 md:p-6 mb-6">
     <!-- 
     text-lg
 字体大小：大号文本
@@ -43,5 +43,14 @@ mb-4
 
 
 <script setup>
+import { ref,onMounted} from 'vue'
+import {useTilt} from '../composables/useTilt'
+
 defineProps(['title'])
+
+const cardRef = ref(null)
+const {init} = useTilt()
+onMounted(()=>{
+  init(cardRef.value)
+})
 </script>
