@@ -18,10 +18,10 @@ export const resumeInfo = {
   skills: [
     { label: 'Java / Spring全家桶 / MyBatis', level: '精通' },
     { label: 'React 19 / Hooks / Vite', level: '熟悉' },
-    { label: 'Python / FastAPI / Flask', level: '熟悉' },
+    { label: 'Python / FastAPI', level: '熟悉' },
     { label: 'HTML / CSS / JavaScript / TypeScript / Vue3 / Node.js', level: '熟悉' },
     { label: 'Three.js / ECharts / Element-Plus 数据可视化', level: '熟悉' },
-    { label: 'MySQL / Redis / SQL Server', level: '熟悉' },
+    { label: 'MySQL', level: '熟悉' },
     { label: 'RBAC权限体系 / BFF转发层 / RESTful接口设计', level: '熟悉' },
     { label: 'Git / GitHub Actions / MVC分层架构', level: '熟悉' }
   ],
