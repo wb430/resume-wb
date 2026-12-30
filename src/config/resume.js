@@ -63,6 +63,18 @@ export const resumeInfo = {
       ]
     },
     {
+      name: '电商商品管理平台（前后端分离）',
+      time: '2026.07 - 至今',
+      tech: 'Spring Boot 3、MyBatis、MySQL、Vue3、Vite、Element Plus、PageHelper、Axios、wangEditor',
+      content: [
+        '针对中小商家商品资料分散、上下架不同步的痛点，独立开发前后端分离的商品管理平台，覆盖管理后台与前台商城双端，支持管理员与普通用户双角色，实现商品、分类、轮播图、用户的全链路管理；',
+        '后端采用Controller–Service–Mapper三层架构，基于Spring Boot + MyBatis搭建RESTful接口，统一封装Result响应体与全局异常处理；MyBatis动态SQL + PageHelper物理分页实现多条件组合查询，LEFT JOIN关联分类表一次返回冗余字段；',
+        '基于MultipartFile实现图片上传与wangEditor富文本图片回传，配置CORS解决前后端分离跨域问题；',
+        '前端基于Vue3（Composition API）+ Element Plus搭建，封装Axios拦截器统一处理超时与401鉴权跳转，Vue Router懒加载 + 嵌套路由实现后台菜单与登录态校验；',
+        '编写CRUD代码生成工具，一键生成Controller/Service/Mapper/XML/Vue五件套；独立完成6大实体、5张核心表、35+接口、15+页面的全栈开发，核心业务链路全部联调通过。'
+      ]
+    },
+    {
       name: '个人学习计时器与效率分析软件',
       time: '2025.05 - 2025.07',
       tech: 'Java 17、Swing、CSV持久化、MVC分层架构',
