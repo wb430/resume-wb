@@ -7,7 +7,7 @@ export const resumeInfo = {
     name: '王博',
     job: '全栈开发',
     avatar: 'avatar.jpg', 
-    intro: '软件工程本科，掌握Java、Python、Vue、C++/Qt多栈开发，具备桌面工具、GNSS协议解析、数据可视化项目实战经验，熟悉前后端主流技术栈，擅长分层架构设计与协议开发，学习能力强，具备良好工程化思维与团队协作能力。',
+    intro: '软件工程本科，掌握Java、Python、Vue、React、C++/Qt多栈开发。正在企业实习，参与CloudNest-Platform机器人云平台（React 19 + FastAPI）全栈开发，负责用户/部门/角色权限、厂商对接、日志管理等模块；另有Three.js卫星数据可视化、GNSS协议解析、桌面工具等项目实战经验，熟悉前后端主流技术栈，擅长分层架构设计与协议开发，学习能力强，具备良好工程化思维与团队协作能力。',
     phone: '184-3536-3375',
     email: '2562105152@qq.com',
     location: '山西省阳泉市',
@@ -17,13 +17,15 @@ export const resumeInfo = {
   },
   skills: [
     { label: 'Java / Spring全家桶 / MyBatis', level: '精通' },
-    { label: 'Python / Flask', level: '了解' },
-    { label: 'HTML / CSS / JavaScript / Vue / Node.js', level: '熟悉' },
+    { label: 'React 19 / Hooks / Vite', level: '熟悉' },
+    { label: 'Python / FastAPI / Flask', level: '熟悉' },
+    { label: 'HTML / CSS / JavaScript / TypeScript / Vue3 / Node.js', level: '熟悉' },
+    { label: 'Three.js / ECharts / Element-Plus 数据可视化', level: '熟悉' },
     { label: 'C++ / Qt5 / QSerialPort串口', level: '了解' },
-    { label: 'Redis / SQL Server ', level: '熟悉' },
+    { label: 'MySQL / Redis / SQL Server', level: '熟悉' },
+    { label: 'RBAC权限体系 / BFF转发层 / RESTful接口设计', level: '熟悉' },
     { label: 'NTRIP / NMEA-0183协议解析', level: '了解' },
-    { label: '百度地图SDK / GPS轨迹3D可视化', level: '了解' },
-    { label: 'Git / Npm / MVC分层架构', level: '了解' }
+    { label: 'Git / GitHub Actions / MVC分层架构', level: '熟悉' }
   ],
   education: [
     {
@@ -35,8 +37,33 @@ export const resumeInfo = {
       desc: '专业基础扎实，完成各类课程实训；积极参与校园分享、社会实践与志愿服务；兼顾文体活动，获奖学金、竞赛多项荣誉，做到理论与开发实操结合。'
     }
   ],
-  experience: [],
+  experience: [
+    {
+      company: '北京云栖处智能机器人有限公司 · CloudNest-Platform 机器人云平台',
+      position: '全栈开发实习生 · React 19 + Vite + FastAPI',
+      startTime: '2026.11.09',
+      endTime: '至今',
+      content: [
+        '参与机器人云平台全栈开发，平台采用BFF转发架构：前端React 19纯JS，后端FastAPI负责鉴权、参数校验、敏感信息脱敏与上游平台接口编排，本地不落库；',
+        '负责组织权限域：用户管理（详情/编辑弹窗、增员、删除、搜索扩展、状态开关、手机号唯一性校验）、部门管理（可搜索下拉、成员调动）、角色权限（角色数据源迁移、权限树授权、菜单管理接入），实现前后端双重校验与越权收敛；',
+        '抽取usePermission自定义Hook与用户表单公共组件，统一提交Hook与弹窗外壳，消除多弹窗重复代码，提升组件复用率；',
+        '负责厂商对接模块：厂商台账、厂商账户、账户授权、设备同步与私有能力白名单四个Tab全栈落地，后端完成校验/脱敏/业务编排，并编写400+行单元测试覆盖权限边界与参数校验；',
+        '负责日志管理模块：操作日志、登录日志、在线用户只读查询（筛选/分页/详情弹窗），抽取QueryFilterCard公共筛选组件供三处页面复用；完成用户-厂商-设备绑定、关于模块、用户表格可视区等功能；',
+        '实习期间累计完成30+个开发任务，沉淀任务教程与问题复盘文档30余篇，形成接口契约核对、控制台定位白屏、数据结构先行验证等排查方法论。'
+      ]
+    }
+  ],
   projects: [
+    {
+      name: 'Vue3 + Three.js 卫星可视化平台（3Dspace）',
+      time: '2026.09 - 2026.10',
+      tech: 'Vue3、TypeScript、Three.js、satellite.js、GitHub Actions/Pages',
+      content: [
+        '独立开发3D卫星+近地天体可视化平台：Three.js渲染地球与卫星轨道，SGP4模型推算卫星实时位置，展示卫星列表、ISS位置与近地天体数据；',
+        '对接Celestrak TLE、NASA等外部接口，设计本地缓存（2小时过期）+接口重试+数据快照兜底的多级加载策略，解决外部接口不稳定导致的列表空白问题；',
+        '已通过GitHub Actions自动部署上线：https://wb430.github.io/3Dspace/ ，推送main分支自动发布，并修复SPA子路由刷新404问题。'
+      ]
+    },
     {
       name: '个人学习计时器与效率分析软件',
       time: '2025.05 - 2025.07',
