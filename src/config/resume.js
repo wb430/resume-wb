@@ -64,7 +64,7 @@ export const resumeInfo = {
     },
     {
       name: '电商商品管理平台（前后端分离）',
-      time: '2026.07 - 至今',
+      time: '2026.07 - 2026.09',
       tech: 'Spring Boot 3、MyBatis、MySQL、Vue3、Vite、Element Plus、PageHelper、Axios、wangEditor',
       content: [
         '针对中小商家商品资料分散、上下架不同步的痛点，独立开发前后端分离的商品管理平台，覆盖管理后台与前台商城双端，支持管理员与普通用户双角色，实现商品、分类、轮播图、用户的全链路管理；',
