@@ -7,7 +7,7 @@ export const resumeInfo = {
     name: '王博',
     job: '全栈开发',
     avatar: 'avatar.jpg', 
-    intro: '软件工程本科，掌握Java、Python、Vue、React、C++/Qt多栈开发。正在企业实习，参与CloudNest-Platform机器人云平台（React 19 + FastAPI）全栈开发，负责用户/部门/角色权限、厂商对接、日志管理等模块；另有Three.js卫星数据可视化、GNSS协议解析、桌面工具等项目实战经验，熟悉前后端主流技术栈，擅长分层架构设计与协议开发，学习能力强，具备良好工程化思维与团队协作能力。',
+    intro: '软件工程本科，掌握Java、Python、Vue、React多栈开发。正在企业实习，参与CloudNest-Platform机器人云平台（React 19 + FastAPI）全栈开发，负责用户/部门/角色权限、厂商对接、日志管理等模块；另有Three.js卫星数据可视化、桌面工具等项目实战经验，熟悉前后端主流技术栈，擅长分层架构设计，学习能力强，具备良好工程化思维与团队协作能力。',
     phone: '184-3536-3375',
     email: '2562105152@qq.com',
     location: '山西省阳泉市',
@@ -21,10 +21,8 @@ export const resumeInfo = {
     { label: 'Python / FastAPI / Flask', level: '熟悉' },
     { label: 'HTML / CSS / JavaScript / TypeScript / Vue3 / Node.js', level: '熟悉' },
     { label: 'Three.js / ECharts / Element-Plus 数据可视化', level: '熟悉' },
-    { label: 'C++ / Qt5 / QSerialPort串口', level: '了解' },
     { label: 'MySQL / Redis / SQL Server', level: '熟悉' },
     { label: 'RBAC权限体系 / BFF转发层 / RESTful接口设计', level: '熟悉' },
-    { label: 'NTRIP / NMEA-0183协议解析', level: '了解' },
     { label: 'Git / GitHub Actions / MVC分层架构', level: '熟悉' }
   ],
   education: [
@@ -40,7 +38,7 @@ export const resumeInfo = {
   experience: [
     {
       company: '北京云栖处智能机器人有限公司 · CloudNest-Platform 机器人云平台',
-      position: '全栈开发实习生 · React 19 + Vite + FastAPI',
+      position: '前端开发实习生 · React 19 + Vite + FastAPI',
       startTime: '2026.11.09',
       endTime: '至今',
       content: [
@@ -75,28 +73,6 @@ export const resumeInfo = {
         '封装DAO层实现CSV本地数据持久化，完成学习会话、分心记录增删查与周/月度数据聚合；',
         '学习报告模块统计时长、科目占比、专注度趋势，项目完整通过答辩验收。'
       ]
-    },
-    {
-      name: '基于Qt的NTRIP协议栈GNSS桌面工具',
-      time: '2026.04 - 2026.05',
-      tech: 'C++、Qt5、QTcp网络、QSerialPort、NTRIP1.0、信号与槽',
-      content: [
-        '面向RTK高精度定位场景，集成NTRIP转发服务、数据源上传、差分接收三大模块；',
-        '从零实现NTRIP协议栈，完成Caster/Server/Client模块，处理握手、挂载点、并发广播、连接管理；',
-        '信号槽分离UI与业务逻辑，Qt Designer制作可视化面板，监控连接状态、日志、数据导出；',
-        '串口采集并解析NMEA协议（GPGGA/GPRMC等），提取坐标、卫星数量等定位信息；',
-        '解决TCP粘包、串口硬件适配、网络稳定性问题，单程序一站式部署差分服务，调试效率大幅提升。'
-      ]
-    },
-    {
-      name: '静态个人简历网站（本项目）',
-      time: '2026.07',
-      tech: 'Vue3 + Vite + UnoCSS',
-      content: [
-        '基于Vue3开发响应式简历展示网站，同时适配PC端与移动端；',
-        '简历数据配置化管理，修改信息无需改动页面代码；',
-        '纯静态打包，支持Vercel/GitHub Pages/云OSS一键部署。'
-      ]
     }
   ],
   certificates: [
@@ -111,7 +87,7 @@ export const resumeInfo = {
   ],
   selfEval: [
     '专业能力：软件工程专业基础扎实，可将理论落地实际开发，熟练运用多技术栈完成项目；',
-    '学习能力：踏实自律，主动钻研新技术，持续拓展前后端、协议开发相关知识；',
+    '学习能力：踏实自律，主动钻研新技术，持续拓展前后端相关知识；',
     '综合素质：具备团队协作意识，善于沟通，虚心接纳建议；擅长复盘总结，能高效完成开发任务，责任心强。'
   ]
 }
